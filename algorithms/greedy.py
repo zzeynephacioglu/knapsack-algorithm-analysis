@@ -1,0 +1,1 @@
+#Açgözlü algoritma

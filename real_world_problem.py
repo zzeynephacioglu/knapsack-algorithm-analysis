@@ -1,0 +1,1 @@
+#Gerçek hayat uygulaması

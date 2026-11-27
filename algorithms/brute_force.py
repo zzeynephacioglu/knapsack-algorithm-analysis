@@ -1,0 +1,1 @@
+#Kaba kuvvet algoritması
